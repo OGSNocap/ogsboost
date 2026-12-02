@@ -1,0 +1,14 @@
+{
+  "name": "OGS BOOST",
+  "short_name": "OGS BOOST",
+  "description": "Ton carnet de progression à la salle",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
+  "icons": [
+    { "src": "/ogs-boost-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/ogs-boost-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
